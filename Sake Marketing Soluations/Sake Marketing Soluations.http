@@ -1,0 +1,6 @@
+@Sake_Marketing_Soluations_HostAddress = http://localhost:5098
+
+GET {{Sake_Marketing_Soluations_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .email-wrapper {
+            width: 100%;
+            background-color: #f4f7f6;
+            padding: 40px 0;
+        }
+
+        .email-card {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .header {
+            background-color: #1a252f;
+            padding: 30px;
+            text-align: center;
+            color: #ffffff;
+            border-bottom: 4px solid #3498db;
+        }
+
+            .header h1 {
+                margin: 0;
+                font-size: 24px;
+                font-weight: 600;
+                letter-spacing: 1px;
+            }
+
+        .content {
+            padding: 35px;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+            .content p {
+                margin-top: 0;
+                font-size: 16px;
+                color: #555555;
+            }
+
+        .details-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+            .details-table th, .details-table td {
+                padding: 14px;
+                border-bottom: 1px solid #eeeeee;
+                text-align: left;
+                font-size: 15px;
+            }
+
+            .details-table th {
+                background-color: #f8f9fa;
+                width: 35%;
+                color: #2c3e50;
+                font-weight: 600;
+            }
+
+            .details-table td {
+                color: #55555;
+            }
+
+        .message-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .message-title {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .message-content {
+            font-style: italic;
+            color: #555555;
+            font-size: 15px;
+            white-space: pre-wrap;
+        }
+
+        .footer {
+            background-color: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #999999;
+            font-size: 13px;
+            border-top: 1px solid #eeeeee;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="email-card">
+            <div class="header">
+                <h1>New Consultation Request</h1>
+            </div>
+            <div class="content">
+                <p>Hello,</p>
+                <p>You have received a new consultation request from your system. Here are the client's details:</p>
+
+                <table class="details-table">
+                    <tr>
+                        <th>Full Name</th>
+                        <td>{{Name}}</td>
+                    </tr>
+                    <tr>
+                        <th>Phone Number</th>
+                        <td>{{PhoneNumber}}</td>
+                    </tr>
+                    <tr>
+                        <th>Email Address</th>
+                        <td>{{Email}}</td>
+                    </tr>
+                    <!-- الحقول الجديدة تم إضافتها هنا -->
+                    <tr>
+                        <th>Company Name</th>
+                        <td>{{CompanyName}}</td>
+                    </tr>
+                    <tr>
+                        <th>Estimated Budget</th>
+                        <td>{{EstimatedBudget}}</td>
+                    </tr>
+                </table>
+
+                <div class="message-box">
+                    <span class="message-title">Consultation Details:</span>
+                    <div class="message-content">{{Message}}</div>
+                </div>
+            </div>
+            <div class="footer">
+                <p>This is an automated notification from Sake Marketing Solutions.</p>
+                <p>&copy; 2026 Sake Marketing Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 
